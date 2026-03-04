@@ -2,6 +2,12 @@
 
 A small React-based UI for querying an AI assistant via an n8n webhook. This repository contains the source code for the web interface.
 
+## Workflow Architecture
+
+Below is the reference workflow used by the frontend to communicate with the n8n webhook.
+
+![n8n Workflow](public/image.png)
+
 ## Getting started
 
 1. Create a `.env` file in the project root and set the webhook URL:
